@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-primary: #2563eb;
+    --brand-primary-dark: #1d4ed8;
+    --growth-green: #16a34a;
+    --alert-orange: #ea580c;
+    --surface-bg: #f8fafc;
+    --card-bg: #ffffff;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", sans-serif;
+    background-color: var(--surface-bg);
+    color: #0f172a;
+  }
+}
+
+.card-base {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.card-hover {
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.card-hover:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 8px 20px -8px rgba(37, 99, 235, 0.14);
+}
